@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "catalog_version": "2026.07.17",
-  "released": "2026-07-17",
-  "game_count": 462783,
+  "catalog_version": "2026.07.21",
+  "released": "2026-07-21",
+  "game_count": 463433,
   "min_app_version": "2.15.1",
-  "url": "https://github.com/prof-mojo/game-night-catalog/releases/download/catalog-2026.07.17/game_night_catalog.db.gz",
-  "compressed_bytes": 245733318,
-  "sha256": "ab38e4a8d850e0e1503bf6018380cec6c732ba72a41e9a5dcc56d647e88d29c4"
+  "url": "https://github.com/prof-mojo/game-night-catalog/releases/download/catalog-2026.07.21/game_night_catalog.db.gz",
+  "compressed_bytes": 219334123,
+  "sha256": "4dfda38ee323b34fd39271429b3c96b25ae897cbb8c2e507e7f7ec2a93f5c83a"
 }
